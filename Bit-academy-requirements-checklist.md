@@ -5,63 +5,63 @@ These checklists are used to keep track of if issues are created for these topic
 # Backend Checklist
 
 ## Project Structure
-- [ ] Maven-based Spring Boot application
-- [ ] Multi-module architecture (front-end, back-end)
+- [x] Maven-based Spring Boot application
+- [x] Multi-module architecture (front-end, back-end)
 
 ## API & Code Generation
 - [ ] Schema-first approach using Swagger/OpenAPI
 - [ ] DTOs generated for both backend and frontend from schema
 
 ## Code Quality & Build
-- [ ] Modernizer Maven Plugin (must run without errors)
-- [ ] Error-Prone Maven Plugin (must run without errors)
-- [ ] Static code analysis integrated into build process
+- [x] Modernizer Maven Plugin (must run without errors)
+- [x] Error-Prone Maven Plugin (must run without errors)
+- [x] Static code analysis integrated into build process
 
 ## Database
-- [ ] Postgres database set up (Docker optional)
-- [ ] Flyway migrations for database versioning
+- [x] Postgres database set up (Docker optional)
+- [x] Flyway migrations for database versioning
 
 ## Testing
-- [ ] At least 80% code coverage met
-- [ ] Minimum of 5 unit tests written
-- [ ] Minimum of 2 integration tests written
-- [ ] Minimum of 1 end-to-end test written
+- [x] At least 80% code coverage met
+- [x] Minimum of 5 unit tests written
+- [x] Minimum of 2 integration tests written
+- [x] Minimum of 1 end-to-end test written
 
 ## Deployment & Profiles
-- [ ] Environment-specific configurations for local
-- [ ] Environment-specific configurations for test
+- [x] Environment-specific configurations for local
+- [x] Environment-specific configurations for test
 
 ## Authentication & Authorization
-- [ ] Spring Security integration
-- [ ] Session-based authentication
-- [ ] Role-based access control
+- [x] Spring Security integration
+- [x] Session-based authentication
+- [x] Role-based access control
 
 ## User Management
-- [ ] User registration with email verification
-- [ ] Magic link activation via email
-- [ ] User data: username, email, password
-- [ ] User account management (CRUD operations on own packages)
+- [x] User registration with email verification
+- [x] Magic link activation via email
+- [x] User data: username, email, password
+- [x] User account management (CRUD operations on own packages)
 
 ## Package Management
-- [ ] Owner(s) support
-- [ ] Package versions with version number
-- [ ] Package versions with description
-- [ ] Package versions with publication date
-- [ ] Package versions with download count
-- [ ] Package versions with file size
-- [ ] Package versions with license information
-- [ ] ZIP file upload support
-- [ ] README support
-- [ ] Changelog support
+- [x] Owner(s) support
+- [x] Package versions with version number
+- [x] Package versions with description
+- [x] Package versions with publication date
+- [x] Package versions with download count
+- [x] Package versions with file size
+- [x] Package versions with license information
+- [x] ZIP file upload support
+- [x] README support
+- [x] Changelog support
 
 ## Search & Discovery
-- [ ] Package search with server-side implementation
-- [ ] Pagination support
+- [x] Package search with server-side implementation
+- [x] Pagination support
 
 ## Administrative Features
-- [ ] Admin user role with full CRUD permissions
-- [ ] User account blocking/management
-- [ ] Package deletion (makes packages unavailable for download)
+- [x] Admin user role with full CRUD permissions
+- [x] User account blocking/management
+- [x] Package deletion (makes packages unavailable for download)
 
 ## Technical Constraints
 - [ ] Only approved libraries from provided list are used
@@ -89,46 +89,46 @@ These checklists are used to keep track of if issues are created for these topic
 ## Pages
 
 ### Homepage
-- [ ] Search bar (accessible from all pages, incorporated in layout)
-- [ ] Trending packages (based on downloads, with a given limit)
-- [ ] Search results with sorting options (downloads, date published) and pagination controls
+- [x] Search bar (accessible from all pages, incorporated in layout)
+- [x] Trending packages (based on downloads, with a given limit)
+- [x] Search results with sorting options (downloads, date published) and pagination controls
 
 ### Package Page
-- [ ] Markdown preview for README files (use suggested package, no custom parser)
-- [ ] Detailed package view showing all metadata
-- [ ] Package version history and changelog display
-- [ ] Download button with download count tracking
+- [x] Markdown preview for README files (use suggested package, no custom parser)
+- [x] Detailed package view showing all metadata
+- [x] Package version history and changelog display
+- [x] Download button with download count tracking
 - [ ] Transition to edit page if admin or owner
-- [ ] Quick actions for package management (edit, delete, upload new version)
-- [ ] Confirmation dialogs for destructive actions (delete package, etc.)
+- [x] Quick actions for package management (edit, delete, upload new version)
+- [x] Confirmation dialogs for destructive actions (delete package, etc.)
 
 ### Edit Package Page
-- [ ] Change metadata with form
-- [ ] Create new version with changelog
-- [ ] Markdown editor with preview for README files (use suggested package, no custom parser)
-- [ ] Drag-and-drop file upload interface
-- [ ] Upload progress indicators
-- [ ] Image preview for package logos/screenshots
-- [ ] Toast notifications for actions (update success, errors, etc.)
+- [x] Change metadata with form
+- [x] Create new version with changelog
+- [x] Markdown editor with preview for README files (use suggested package, no custom parser)
+- [x] Drag-and-drop file upload interface
+- [x] Upload progress indicators
+- [x] Image preview for package logos/screenshots
+- [x] Toast notifications for actions (update success, errors, etc.)
 
 ### Create Package Page
-- [ ] Create a package via validated form
-- [ ] Drag-and-drop file upload interface
-- [ ] Upload progress indicators
-- [ ] Toast notifications for actions (created success, errors, etc.)
+- [x] Create a package via validated form
+- [x] Drag-and-drop file upload interface
+- [x] Upload progress indicators
+- [x] Toast notifications for actions (created success, errors, etc.)
 
 ### User Page
-- [ ] Personal dashboard showing user's uploaded packages
-- [ ] User profile management (edit username, email, change password)
+- [x] Personal dashboard showing user's uploaded packages
+- [x] User profile management (edit username, email, change password)
 - [ ] Change ownership
-- [ ] Email verification status display and resend functionality
-- [ ] Account activation via magic link handling
-- [ ] Toast notifications for actions (email send, user activated, changed info, errors, etc.)
+- [x] Email verification status display and resend functionality
+- [x] Account activation via magic link handling
+- [x] Toast notifications for actions (email send, user activated, changed info, errors, etc.)
 
 ### Login Page
-- [ ] Login with credentials (with proper validation)
-- [ ] Logout button in navigation bar if logged in (no separate page needed)
+- [x] Login with credentials (with proper validation)
+- [x] Logout button in navigation bar if logged in (no separate page needed)
 
 ### Admin Page
-- [ ] Admin dashboard for user management
-- [ ] User blocking/unblocking interface
+- [x] Admin dashboard for user management
+- [x] User blocking/unblocking interface
