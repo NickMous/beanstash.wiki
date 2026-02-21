@@ -6,3 +6,4 @@ Want to document stuff? Please commit it too!
 
 ## Bit academy requirements
 
+- [[Bit academy requirements checklist]]
